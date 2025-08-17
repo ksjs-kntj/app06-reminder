@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>app06-reminder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>リマインダー ⏰</h1>
+
+    <div class="row">
+      <button id="permBtn">通知を有効にする</button>
+      <span id="permStatus" class="muted"></span>
+    </div>
+
+    <form id="form" class="row" autocomplete="off">
+      <input id="msg" type="text" placeholder="メッセージ（例: 休憩する）">
+      <input id="mins" type="number" min="1" value="5"> 分後
+      <button id="addBtn" type="submit">セット</button>
+    </form>
+
+    <h2>セット済み</h2>
+    <ul id="list" class="items"></ul>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
